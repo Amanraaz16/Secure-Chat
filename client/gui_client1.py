@@ -237,7 +237,7 @@ class FileBubble(QFrame):
         else:
             bg = "#16252b" if dark_mode else "#ffffff"
             fg = "#e6eeee" if dark_mode else "#1d2b2e"
-            card.setStyleSheet(f"QFrame {{ background: {bg}; color: {fg}; border: 1px solid #e0dacd; border-radius: 12px; }} QPushButton {{ background: transparent; color: {fg}; border: 1px solid #b9c4c2; border-radius: 7px; padding: 5px 10px; }}")
+            card.setStyleSheet(f"QFrame {{ background: {bg}; color: {fg}; border: 1px solid #e0dacd; border-radius: 12px; }} QLabel {{ border: none; background: transparent; color: {fg}; }} QPushButton {{ background: transparent; color: {fg}; border: 1px solid #b9c4c2; border-radius: 7px; padding: 5px 10px; }}")
             layout.addWidget(card)
             layout.addStretch()
 
